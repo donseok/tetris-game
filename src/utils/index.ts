@@ -1,0 +1,92 @@
+/**
+ * Utils Layer - 모든 유틸리티 내보내기
+ *
+ * 게임에서 사용되는 모든 유틸리티 함수와 상수를 한 곳에서 내보냅니다.
+ */
+
+// Constants
+export {
+  BOARD_WIDTH,
+  BOARD_HEIGHT,
+  CELL_SIZE,
+  BOARD_PIXEL_WIDTH,
+  BOARD_PIXEL_HEIGHT,
+  COLORS,
+  GRAVITY_BASE_SPEED,
+  GRAVITY_MIN_SPEED,
+  GRAVITY_LEVEL_MULTIPLIER,
+  INPUT_REPEAT_DELAY,
+  INPUT_MOVE_DELAY,
+  HARD_DROP_DELAY,
+  SCORE_SINGLE_LINE,
+  SCORE_DOUBLE_LINE,
+  SCORE_TRIPLE_LINE,
+  SCORE_TETRIS,
+  SCORE_SOFT_DROP,
+  SCORE_HARD_DROP,
+  LINES_PER_LEVEL,
+  MAX_LEVEL,
+  DEFAULT_GAME_CONFIG,
+  NEXT_PIECE_PREVIEW_SIZE,
+  GAME_OVER_ANIMATION_DURATION,
+  DEBUG_MODE,
+  DEBUG_SHOW_GRID,
+  DEBUG_SHOW_COLLISION,
+  DEBUG_GRAVITY_SPEED,
+  GAME_START_DELAY,
+  PIECE_SPAWN_DELAY,
+  LINE_CLEAR_ANIMATION_DURATION,
+  LEVEL_UP_ANIMATION_DURATION,
+  PIECE_LOCK_DELAY,
+  DEFAULT_KEY_BINDINGS,
+  validateConstants,
+} from './constants';
+
+// Math utilities
+export {
+  clamp,
+  isInBounds,
+  positionEqual,
+  manhattanDistance,
+  euclideanDistance,
+  lerp,
+  round,
+  isInteger,
+  gcd,
+  lcm,
+  randomInt,
+  randomElement,
+  randomChance,
+  degreesToRadians,
+  radiansToDegrees,
+  multiplyInt,
+  divideInt,
+  range,
+  all,
+  any,
+  rangesOverlap,
+} from './math';
+
+// Validators
+export {
+  isValidPosition,
+  isValidDimensions,
+  isValidCell,
+  isValidBoard,
+  isValidTetriminoType,
+  isValidRotationState,
+  isValidPiece,
+  isValidGameStatus,
+  isValidGameConfig,
+  isValidGameStats,
+  isValidGameState,
+  isPositionInBounds,
+  arePositionsInBounds,
+  isPositionEmpty,
+  arePositionsEmpty,
+  isValidColor,
+  isValidScore,
+  isValidLevel,
+  isValidLineCount,
+  isImmutable,
+} from './validators';

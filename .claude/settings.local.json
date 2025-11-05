@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(mkdir:*)",
+      "Bash(src/core )",
+      "Bash(src/systems )",
+      "Bash(src/models )",
+      "Bash(src/ui )",
+      "Bash(src/utils )",
+      "Bash(tests/unit/core )",
+      "Bash(tests/unit/systems )",
+      "Bash(tests/unit/utils )",
+      "Bash(tests/integration )",
+      "Bash(tests/fixtures )",
+      "Bash(public )",
+      "Bash(scripts )",
+      "Bash(config )",
+      "Bash(.github/workflows)",
+      "Bash(npm run test:*)",
+      "Bash(cd:*)",
+      "Bash(npm test)",
+      "Bash(npm test:*)",
+      "Bash(npm run build:*)",
+      "Bash(npx tsc:*)",
+      "mcp__playwright__browser_navigate",
+      "Bash(curl:*)",
+      "Bash(npx vite build)",
+      "Bash(npm install:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "mcp__playwright__browser_console_messages",
+      "mcp__playwright__browser_take_screenshot"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

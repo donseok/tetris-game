@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="현대식 테트리스 게임 - TypeScript 구현">
+  <title>테트리스 - 현대식 게임</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app">
+    <div class="game-container">
+      <header>
+        <h1>🎮 테트리스</h1>
+        <p>현대식 클래식 게임</p>
+      </header>
+
+      <main class="game-main">
+        <div class="game-board">
+          <canvas
+            id="gameCanvas"
+            width="300"
+            height="600"
+            class="game-canvas"
+          ></canvas>
+        </div>
+
+        <aside class="game-info">
+          <div class="info-section">
+            <h3>점수</h3>
+            <p id="score" class="score-value">0</p>
+          </div>
+
+          <div class="info-section">
+            <h3>레벨</h3>
+            <p id="level" class="level-value">1</p>
+          </div>
+
+          <div class="info-section">
+            <h3>라인</h3>
+            <p id="lines" class="lines-value">0</p>
+          </div>
+
+          <div class="info-section next-piece-box">
+            <h3>다음</h3>
+            <canvas
+              id="nextCanvas"
+              width="80"
+              height="80"
+              class="next-canvas"
+            ></canvas>
+          </div>
+
+          <div class="controls">
+            <button id="startBtn" class="btn btn-primary">게임 시작</button>
+            <button id="pauseBtn" class="btn btn-secondary" disabled>일시 정지</button>
+            <button id="resetBtn" class="btn btn-danger">초기화</button>
+          </div>
+
+          <div class="controls-info">
+            <p><strong>조작법</strong></p>
+            <ul>
+              <li>← / → : 이동</li>
+              <li>↓ : 빠른 내리기</li>
+              <li>Space : 바닥 내리기</li>
+              <li>Z / X : 회전</li>
+              <li>P : 일시 정지</li>
+            </ul>
+          </div>
+        </aside>
+      </main>
+
+      <footer>
+        <p>&copy; 2024 테트리스 게임. 모든 권리 보유.</p>
+      </footer>
+    </div>
+  </div>
+
+  <script type="module" src="../src/index.ts"></script>
+</body>
+</html>
